@@ -40,8 +40,8 @@ herdr pane split --current --direction right --cwd "$PWD" --no-focus
 
 # 2. Start the agent in that pane
 herdr agent start writer   --kind claude --pane <writer-pane-id>   -- --model sonnet
-herdr agent start designer --kind codex  --pane <designer-pane-id> -- --model gpt-5
-herdr agent start reviewer --kind codex  --pane <reviewer-pane-id> -- --model gpt-5
+herdr agent start designer --kind codex  --pane <designer-pane-id>
+herdr agent start reviewer --kind codex  --pane <reviewer-pane-id>
 ```
 
 Split `right` for the first pane and `down` after that, so the panes don't become too narrow. Always read pane IDs from the JSON that `herdr` returns; never guess them.

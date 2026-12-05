@@ -57,8 +57,8 @@ Each task file in `.ai/tasks/` has a `Status:` line. Only the listed role may se
    | Agent | Command |
    |-------|---------|
    | Writer | `herdr agent start writer --kind claude --pane <pane-id> -- --model sonnet` |
-   | Designer | `herdr agent start designer --kind codex --pane <pane-id> -- --model gpt-5` |
-   | Reviewer | `herdr agent start reviewer --kind codex --pane <pane-id> -- --model gpt-5` |
+   | Designer | `herdr agent start designer --kind codex --pane <pane-id>` |
+   | Reviewer | `herdr agent start reviewer --kind codex --pane <pane-id>` |
 
    The founder can also run these manually from a terminal. Full steps are in `roles/coordinator.md`.
 3. **Monitor and review.** Agent status shows in the Herdr Workbench sidebar. When the Writer or Designer finishes, it writes a handoff file. The Coordinator then prompts the Reviewer, who either approves the work or sends it back.
