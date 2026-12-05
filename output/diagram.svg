@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Pick Your Movie Night</title>
+  <desc id="svg-desc">A quick mood guide: choose Thrill for Action or Horror, Laugh for Comedy, Feel for Drama or Awards contenders, or Escape for Animation, Fantasy, or Sci-fi.</desc>
+  <rect width="800" height="500" fill="#141B2D"/>
+
+  <text x="400" y="42" text-anchor="middle" fill="#F7F3EA" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700">Pick Your Movie Night</text>
+
+  <!-- Connectors sit behind the nodes. -->
+  <g fill="none" stroke="#F2B84B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M400 137 V166 H108 V198"/>
+    <path d="M400 166 H303 V198"/>
+    <path d="M400 166 H498 V198"/>
+    <path d="M400 166 H693 V198"/>
+    <path d="M108 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
+    <path d="M303 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
+    <path d="M498 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
+    <path d="M693 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
+  </g>
+
+  <rect x="210" y="67" width="380" height="70" rx="18" fill="#F7F3EA" stroke="#F2B84B" stroke-width="3"/>
+  <text x="400" y="96" text-anchor="middle" fill="#141B2D" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1">START HERE</text>
+  <text x="400" y="121" text-anchor="middle" fill="#141B2D" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">What are you in the mood for?</text>
+
+  <g font-family="Helvetica, Arial, sans-serif">
+    <g>
+      <rect x="20" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
+      <path d="M34 200 H182 Q196 200 196 214 V246 H20 V214 Q20 200 34 200" fill="#B3262E"/>
+      <text x="108" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Thrill</text>
+      <text x="108" y="281" text-anchor="middle" fill="#141B2D" font-size="16" font-weight="700">Action / Horror</text>
+      <text x="108" y="322" text-anchor="middle" fill="#141B2D" font-size="14">For a pulse-raising</text>
+      <text x="108" y="343" text-anchor="middle" fill="#141B2D" font-size="14">night at the movies</text>
+    </g>
+    <g>
+      <rect x="215" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
+      <path d="M229 200 H377 Q391 200 391 214 V246 H215 V214 Q215 200 229 200" fill="#B3262E"/>
+      <text x="303" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Laugh</text>
+      <text x="303" y="281" text-anchor="middle" fill="#141B2D" font-size="16" font-weight="700">Comedy</text>
+      <text x="303" y="322" text-anchor="middle" fill="#141B2D" font-size="14">For an easygoing,</text>
+      <text x="303" y="343" text-anchor="middle" fill="#141B2D" font-size="14">feel-good outing</text>
+    </g>
+    <g>
+      <rect x="410" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
+      <path d="M424 200 H572 Q586 200 586 214 V246 H410 V214 Q410 200 424 200" fill="#B3262E"/>
+      <text x="498" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Feel</text>
+      <text x="498" y="278" text-anchor="middle" fill="#141B2D" font-size="15" font-weight="700">Drama / Awards</text>
+      <text x="498" y="299" text-anchor="middle" fill="#141B2D" font-size="15" font-weight="700">contenders</text>
+      <text x="498" y="343" text-anchor="middle" fill="#141B2D" font-size="14">For a story that stays</text>
+      <text x="498" y="364" text-anchor="middle" fill="#141B2D" font-size="14">with you</text>
+    </g>
+    <g>
+      <rect x="605" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
+      <path d="M619 200 H767 Q781 200 781 214 V246 H605 V214 Q605 200 619 200" fill="#B3262E"/>
+      <text x="693" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Escape</text>
+      <text x="693" y="278" text-anchor="middle" fill="#141B2D" font-size="14" font-weight="700">Animation / Fantasy</text>
+      <text x="693" y="299" text-anchor="middle" fill="#141B2D" font-size="14" font-weight="700">/ Sci-fi</text>
+      <text x="693" y="343" text-anchor="middle" fill="#141B2D" font-size="14">For a trip somewhere</text>
+      <text x="693" y="364" text-anchor="middle" fill="#141B2D" font-size="14">out of the ordinary</text>
+    </g>
+  </g>
+
+  <path d="M40 421 H760" stroke="#F2B84B" stroke-width="1" opacity="0.65"/>
+  <text x="400" y="456" text-anchor="middle" fill="#F2B84B" font-family="Helvetica, Arial, sans-serif" font-size="16">Find this month's picks in the guide.</text>
+</svg>

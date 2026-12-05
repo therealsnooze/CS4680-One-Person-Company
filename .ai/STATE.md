@@ -1,11 +1,12 @@
 # Project State
 
-Overall status: idle
+Overall status: done
 
 | Task | Owner | Status |
 |------|-------|--------|
-| writer_task | Writer | â€” |
-| designer_task | Designer | â€” |
+| writer_task | Writer | approved |
+| designer_task | Designer | approved |
 
 ## Log
-<!-- Reviewer appends entries here, e.g. "2026-12-04 â€” writer_task approved" -->
+- 2026-12-04 — designer_task approved.
+- 2026-12-04 — writer_task approved after rework; see `.ai/reviews/writer_review.md`.
