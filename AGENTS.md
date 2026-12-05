@@ -49,6 +49,20 @@ Each task file in `.ai/tasks/` has a `Status:` line. Only the listed role may se
 4. Reviewer reviews, writes `.ai/reviews/<role>_review.md`, and sets each task to `approved` or `needs_rework`. When everything is approved, the Reviewer marks the project done in `.ai/STATE.md`.
 5. Coordinator assembles `output/package.md` from the approved deliverables and reports back to the founder.
 
+## Running the Team in Herdr
+
+1. **Start the Coordinator.** In the Herdr Workbench, open a new session in this project folder and start Claude Code. This is the only pane the founder interacts with directly.
+2. **Dispatch other agents via the CLI.** The Coordinator opens a new pane for each agent (`herdr pane split`) and starts the agent in it (`herdr agent start`):
+
+   | Agent | Command |
+   |-------|---------|
+   | Writer | `herdr agent start writer --kind claude --pane <pane-id> -- --model sonnet` |
+   | Designer | `herdr agent start designer --kind codex --pane <pane-id> -- --model gpt-5` |
+   | Reviewer | `herdr agent start reviewer --kind codex --pane <pane-id> -- --model gpt-5` |
+
+   The founder can also run these manually from a terminal. Full steps are in `roles/coordinator.md`.
+3. **Monitor and review.** Agent status shows in the Herdr Workbench sidebar. When the Writer or Designer finishes, it writes a handoff file. The Coordinator then prompts the Reviewer, who either approves the work or sends it back.
+
 ## Rules for All Agents
 
 - Stay in your role. Only write the files your role file lists as outputs.
