@@ -1,104 +1,139 @@
-# Launch Package: Current Movies (December 2026)
+# StudyLoop Launch Content Package
 
-**Status:** All deliverables approved by the Reviewer. See `.ai/STATE.md` and `.ai/reviews/`.
-**Assembled:** 2026-12-04 by the Coordinator.
+Launch date: **January 12, 2027** · Website: **studyloop.example.com** · Assembled 2026-12-04
 
-## Contents
+All four deliverables were approved by the Reviewer (Writer after 4 review rounds, Designer in round 1). Review history: `.ai/reviews/`.
 
-| # | Deliverable | Source file | Owner | Review |
-|---|-------------|-------------|-------|--------|
-| 1 | Blog post (568 words, 5 picks) | `output/blog_post.md` | Writer | Approved after one rework |
-| 2 | Social snippets (2× X, 1× LinkedIn) | `output/social_snippets.md` | Writer | Approved after one rework |
-| 3 | Hero image prompt (16:9) + alt text | `output/image_prompt.md` | Designer | Approved |
-| 4 | "Pick Your Movie Night" flowchart | `output/diagram.svg` | Designer | Approved |
+## At a Glance
 
-## Publishing Notes
+| Deliverable | File | Check |
+|---|---|---|
+| Launch blog post | `output/blog_post.md` | 560 words excluding title; H1, 3-sentence hook, 3 H2 sections, CTA to studyloop.example.com |
+| Social snippets | `output/social_snippets.md` | X #1: 211 chars · X #2: 103 chars · LinkedIn: 123 words, 3 hashtags, ends with a question |
+| Hero image prompt | `output/image_prompt.md` | 16:9, headline space in left third, negative prompt, alt text |
+| How-it-works diagram | `output/diagram.svg` | Valid SVG, viewBox 0 0 800 500, `<title>`/`<desc>`, text ≥14px |
 
-- **Hero image:** Generate it from the prompt in section 3 and place it above the blog title. Keep the headline overlay in the left third. Alt text: *"Friends share popcorn in a warmly lit cinema as subtle holiday lights glow around a generic marquee."*
-- **Flowchart:** Place `diagram.svg` right after the blog intro, before the first pick. Its four moods (Thrill / Laugh / Feel / Escape) match the mood tag on each pick.
-- **Palette:** Use the same palette across all assets: navy `#141B2D`, theater red `#B3262E`, marquee gold `#F2B84B` and off-white `#F7F3EA`.
-- **Check before publishing:** Release dates were verified on 2026-12-04 (sources are listed in `.ai/handoff/writer.md`). *The Debut* opens in limited release on Dec 11, so some cities may get it later. Recheck dates if this goes live after the first week of December.
+**Core message (all pieces):** Syllabus → Schedule → Focus sessions → Reminders → Ready for exams. StudyLoop spreads your study time across the semester so you stop cramming.
+
+**Shared palette (image prompt + diagram):** Deep Indigo `#23305E` · Loop Teal `#2A9D8F` · Sunrise Yellow `#F4C95D` · Soft Coral `#E76F51` · Warm Paper `#FAF7F0`
+
+**Facts used everywhere:** iOS, Android, and web (no desktop app) · Free plan up to 3 courses · StudyLoop Plus $4.99/month (unlimited courses + Google Calendar sync) · No AI tutoring, homework answers, or grade tracking.
 
 ---
 
 ## 1. Blog Post
 
-### What's Worth Watching This December: Your 2026 Holiday Movie Guide
+### Meet StudyLoop: A Study Planner That Helps You Stop Cramming
 
-December is the best month to be a moviegoer. The big blockbusters arrive, the cozy crowd-pleasers show up, and everyone has a few days off to sit in a dark theater with a giant popcorn. Here are five films opening this month to help you plan your next outing.
+Every semester starts the same way. You promise yourself you'll stay on top of things, and then midterms show up out of nowhere. StudyLoop is a new study planner for college students, and it launches on January 12, 2027, just in time for spring semester.
 
-#### Violent Night 2 (2026)
+#### The Cramming Problem
 
-*Mood: Laugh.* This Christmas action comedy opens December 4. Santa lands on the naughty list, loses his magic, and has to fend for himself against a mob boss, with Mrs. Claus joining the fight. David Harbour returns as Santa, and Kristen Bell plays Mrs. Claus. It's worth seeing because it is the one movie this month that fully embraces the holiday spirit, with a wicked sense of humor. It's best for a night out with friends who like their Christmas cheer a little rowdy. It's an action comedy aimed at adults, so save it for a night without the kids.
+Here's how it usually goes. You start the semester with good intentions. Then classes, work, and everything else fill up your week, and studying keeps getting pushed back. Before long, you're trying to learn a whole semester's worth of material in a rush.
 
-#### The Debut (2026)
+Cramming isn't a character flaw. Most of us just never sit down and turn a syllabus into a real plan. Building a schedule for every class is tedious, so it gets skipped, and the work piles up at the end. If that sounds familiar, you're in good company, and it's exactly the habit StudyLoop is meant to change.
 
-*Mood: Feel.* This musical comedy-drama opens in theaters on December 11. Mona, a shy New Jersey housewife, lands a supporting role in a local stage musical. Her demanding director pushes her hard, and the show starts to take over her life. Julianne Moore and Paul Giamatti star, and Jesse Eisenberg writes and directs. It's worth seeing for the performances and the warm, funny story about taking a chance on yourself. It's best for date night or a movie outing with a friend who loves a good character story.
+That's the gap StudyLoop fills. It spreads your study time across the semester automatically, so you stop cramming. The schedule comes from your syllabus, and your study time is spread out week by week.
 
-#### Dune: Part Three (2026)
+#### How StudyLoop Works
 
-*Mood: Escape.* This sci-fi epic opens December 18 and is directed by Denis Villeneuve. It adapts the next book in the series, following Paul Atreides, now the ruler of the Imperium, as he faces a conspiracy and the weight of his own power. Timothée Chalamet returns in the lead role. It's worth seeing on the biggest screen you can find, because these films are built for huge visuals and booming sound. It's best for sci-fi fans and anyone who wants to disappear into another world for a few hours. If you haven't seen the earlier films, a quick catch-up first will help.
+The idea is simple: **Syllabus → Schedule → Focus sessions → Reminders → Ready for exams.** Here's each step.
 
-#### Avengers: Doomsday (2026)
+1. **Syllabus.** You start with the thing your professor already gave you. Your course syllabus is the starting point for everything else.
+2. **Schedule.** StudyLoop turns that syllabus into a week-by-week study schedule. That schedule is what spreads your study time across the semester.
+3. **Focus sessions.** When it's time to work, StudyLoop runs focus sessions with a built-in timer.
+4. **Reminders.** StudyLoop sends reminders before exams and deadlines.
+5. **Ready for exams.** Because your study time is spread across the semester, you stop cramming.
 
-*Mood: Thrill.* The big superhero crossover also opens December 18. The multiverse is collapsing, and heroes from different worlds must team up against Doctor Doom, played by Robert Downey Jr. The Russo brothers direct a huge ensemble cast that includes Chris Hemsworth, Florence Pugh, and Paul Rudd. It's worth seeing for the sheer scale and the fun of watching so many favorite characters share the screen. It's best for superhero fans and groups who love a loud, crowded opening weekend.
+That's the whole loop, from the syllabus you already have to the exams you're studying for. Every step points at the same goal: spreading your study time across the semester so you stop cramming.
 
-#### The Angry Birds Movie 3 (2026)
+##### What StudyLoop Doesn't Do
 
-*Mood: Laugh.* This animated sequel arrives Christmas week. Red and Silver are now parents of three kids, and they have to balance family life while a new threat appears in their world. Jason Sudeikis and Rachel Bloom lend their voices. It's worth seeing for its silly, wacky humor and bright colors that keep young viewers giggling. It's best for a family with kids, especially if you need a fun afternoon between holiday gatherings.
+We'd rather be upfront. StudyLoop is a planner, not a shortcut. It does not include AI tutoring, homework answers, or grade tracking. It helps you organize your time, and you still do the studying.
 
-#### Your Turn
+#### Platforms and Pricing
 
-Whether you want a laugh, a good cry, or a trip to another galaxy, this month has something for you. Check your local theater for showtimes, since dates can shift. Then tell us in the comments: which movie are you seeing first, and who are you bringing along?
+StudyLoop works on **iOS, Android, and the web**, so you can use it on your phone or in a browser. There is no desktop app.
+
+There are two plans:
+
+- **Free plan:** Includes up to 3 courses. It's a simple way to try StudyLoop on a few classes first.
+- **StudyLoop Plus:** $4.99 per month. You get unlimited courses and calendar sync with Google Calendar.
+
+If you're taking more than three courses or you live in Google Calendar, StudyLoop Plus is built for you. Otherwise, the free plan may be all you need. Either way, you get the same core idea: your syllabus becomes a schedule, with focus sessions and reminders along the way.
+
+#### Get Ready for January 12
+
+StudyLoop launches on **January 12, 2027**, right when spring semester begins. January 12 is the start of spring semester.
+
+To learn more about StudyLoop, visit the website below.
+
+StudyLoop spreads your study time across the semester so you stop cramming. That's true whether you use the free plan or StudyLoop Plus.
+
+Ready to stop cramming? Head to **studyloop.example.com** to learn more and be there when StudyLoop launches on January 12, 2027.
 
 ---
 
 ## 2. Social Snippets
 
-### X/Twitter #1 (Guide Teaser)
+### X/Twitter #1
 
-Dune, Avengers, a rowdy Santa, and a cozy musical. Five movies are hitting theaters this December, and we picked one for every mood. Which one is first on your list? #MovieNight #HolidayMovies
+StudyLoop launches January 12, 2027! It turns your syllabus into a week-by-week study schedule, so you can stop cramming. On iOS, Android, and web, with a free plan: studyloop.example.com #StudyLoop #CollegeLife
 
-*Character count: 192*
+*Character count: 211*
 
-### X/Twitter #2 (Pick Highlight)
+### X/Twitter #2
 
-Feeling like a night out with friends? Violent Night 2 hits theaters Dec 4. Santa loses his magic, lands on the naughty list, and has to fend for himself against a mob boss. Rowdy Christmas fun. #ViolentNight2 #MovieNight
+StudyLoop sends reminders before exams and deadlines. Launching January 12, 2027. #StudyLoop #StudyTips
 
-*Character count: 221*
+*Character count: 103*
 
 ### LinkedIn
 
-The holidays have always been a season for gathering, and theaters are one of the few places where we still do it together. Strangers laugh at the same joke, gasp at the same moment, and cheer when the credits roll. In a year full of streaming queues and solo scrolling, that shared experience feels worth protecting.
+Advisors, you've likely met the student who plans to study "later" and then crams the night before an exam. StudyLoop is a study planner you can recommend to them. It turns a course syllabus into a week-by-week study schedule, runs focus sessions with a built-in timer, and sends reminders before exams and deadlines. The idea is to spread study time across the semester so cramming stops being the default. It works on iOS, Android, and the web. The free plan covers up to 3 courses, and StudyLoop Plus ($4.99/month) adds unlimited courses and Google Calendar sync. StudyLoop launches January 12, 2027, at studyloop.example.com. What's one study habit you wish more of your students started the first week of the semester?
+#StudyLoop #AcademicAdvising #StudySkills
 
-This December brings a wide mix: a sci-fi epic, a superhero crossover, an animated family sequel, and a warm musical comedy. Whatever your taste, there is something that makes a good excuse to get friends, family, or coworkers out of the house and into the same room.
-
-For local theaters, the holiday weeks can make or break the year, and every ticket helps keep that tradition alive.
-
-What movie are you planning to see with someone this season?
-
-#Movies #Holidays #Community
-
-*Word count: 137*
+*Word count: 123*
 
 ---
 
 ## 3. Hero Image Prompt
 
-Create a landscape 16:9 hero image for a friendly guide to choosing movies to see during the December holiday season. Show a cozy, festive moviegoing moment in a classic, warmly detailed cinema auditorium: a small group of adult friends seen from behind or in soft profile, settling into plush theater seats with a shared tub of popcorn, while a softly glowing, generic marquee or blank lightbox and delicate holiday string lights add seasonal atmosphere. Make the people feel natural and candid, with no identifiable likenesses.
+### Subject
+A calm, organized early-semester study moment for a US college student at a bright campus library table. Show a phone with an abstract week-by-week planner made only of colored blocks and simple shapes, alongside a small focus timer, a coffee cup, and a syllabus page with no readable writing. The student looks relaxed and prepared, with their attention on planning their semester.
 
-Compose the scene from a slightly elevated, wide angle looking toward the screen and the group. Keep the friends and popcorn in the right two-thirds as the visual focal point; leave the left third comparatively calm and dark, with softly blurred theater detail, for a headline overlay. Preserve clear negative space and avoid placing bright highlights or important faces in that text area.
+### Composition
+16:9 landscape. Use a slightly elevated three-quarter camera angle across the table. Keep the student, phone, and study materials grouped on the right two-thirds; leave the left third as uncluttered warm, softly lit library background for a headline overlay. Make the phone planner the focal point, with the student and other objects supporting it.
 
-Use **cinematic photography**, with shallow depth of field, subtle film grain, realistic materials, and polished editorial art direction. Light the room with warm marquee gold (`#F2B84B`) and off-white screen glow against deep midnight navy shadows (`#141B2D`); use restrained theater red (`#B3262E`) in seat upholstery or small decor accents. Apply a gentle, rich color grade that keeps skin tones natural and the palette cohesive. The mood is warm, inviting, festive, cinematic, and full of low-key anticipation.
+### Style
+Soft editorial photography with natural textures and understated art direction; realistic, candid, and polished without looking staged.
 
-**Negative prompt / exclusions:** No real actors, celebrity likenesses, recognizable faces, real movie posters, logos, studio branding, theater-chain branding, copyrighted characters, or recognizable film imagery. No readable words, letters, numbers, signs, or interface elements. A blank or purely generic, non-legible marquee is acceptable. Avoid clutter, exaggerated holiday kitsch, harsh flash, or text in the headline-safe left third.
+### Lighting
+Gentle morning window light, soft shadows, and balanced exposure. Keep the open left-side headline area evenly lit and low in detail.
 
-**Alt text:** Friends share popcorn in a warmly lit cinema as subtle holiday lights glow around a generic marquee.
+### Color palette
+- Deep Indigo `#23305E` for dark accents and device details.
+- Loop Teal `#2A9D8F` for planner blocks and small accents.
+- Sunrise Yellow `#F4C95D` for a few warm highlights.
+- Soft Coral `#E76F51` used sparingly in a small accent.
+- Warm Paper `#FAF7F0` for the bright, calm background and paper.
+
+### Mood
+Friendly, upbeat, practical, calm, and organized: the student feels on top of the semester, not stressed.
+
+### Negative prompt
+No legible text, numbers, or UI copy on screens or paper; use abstract shapes and blocks only. No logos or brand marks, including phone or laptop makers. No real people or celebrity likenesses. No robots or AI imagery. No grade sheets, report cards, or test scores. No messy all-nighter or cramming scene. No watermark.
+
+### Alt text
+A relaxed college student plans the semester at a library table with an abstract schedule on a phone, a timer, coffee, and a syllabus.
+
+### Combined prompt
+Create a 16:9 landscape soft editorial photograph of a calm, organized US college student at a bright campus library table early in the semester, relaxed and prepared while looking at a phone displaying an abstract week-by-week planner made only of colored blocks and shapes; include a small focus timer, coffee, and a syllabus page with no readable writing. Slightly elevated three-quarter camera angle across the table; group student, phone, and materials on the right two-thirds, with the left third open, uncluttered, and evenly lit for a headline; phone planner is the focal point. Gentle morning window light, soft shadows, realistic natural textures, understated art direction. Palette: Deep Indigo #23305E, Loop Teal #2A9D8F, Sunrise Yellow #F4C95D, Soft Coral #E76F51 used sparingly, Warm Paper #FAF7F0. Friendly, upbeat, practical, calm, organized mood; no stress. No legible text, numbers, or UI copy on screens or paper (abstract shapes/blocks only); no logos or brand marks including device makers; no real people or celebrity likenesses; no robots or AI imagery; no grade sheets, report cards, or test scores; no messy all-nighter/cramming scene; no watermark.
 
 ---
 
 ## 4. Diagram
 
-File: `output/diagram.svg` (800×500, standalone SVG with a title and description for accessibility).
+![How StudyLoop Works: Syllabus → Schedule → Focus sessions → Reminders → Ready for exams](diagram.svg)
 
-![Pick Your Movie Night: Thrill → Action/Horror, Laugh → Comedy, Feel → Drama/Awards contenders, Escape → Animation/Fantasy/Sci-fi](diagram.svg)
+Source: `output/diagram.svg`

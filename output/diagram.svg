@@ -1,63 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="svg-title svg-desc">
-  <title id="svg-title">Pick Your Movie Night</title>
-  <desc id="svg-desc">A quick mood guide: choose Thrill for Action or Horror, Laugh for Comedy, Feel for Drama or Awards contenders, or Escape for Animation, Fantasy, or Sci-fi.</desc>
-  <rect width="800" height="500" fill="#141B2D"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">How StudyLoop Works</title>
+  <desc id="desc">A five-step flow from adding a syllabus to being ready for exams: syllabus, schedule, focus sessions, reminders, and ready for exams.</desc>
+  <rect width="800" height="500" fill="#FAF7F0"/>
+  <text x="400" y="62" text-anchor="middle" fill="#23305E" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700">How StudyLoop Works</text>
+  <text x="400" y="101" text-anchor="middle" fill="#23305E" font-family="Helvetica, Arial, sans-serif" font-size="16">Spread study time across the semester</text>
 
-  <text x="400" y="42" text-anchor="middle" fill="#F7F3EA" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700">Pick Your Movie Night</text>
+  <g fill="#FAF7F0" stroke="#2A9D8F" stroke-width="3">
+    <rect x="22" y="165" width="136" height="190" rx="18"/>
+    <rect x="181" y="165" width="136" height="190" rx="18"/>
+    <rect x="340" y="165" width="136" height="190" rx="18"/>
+    <rect x="499" y="165" width="136" height="190" rx="18"/>
+  </g>
+  <rect x="658" y="165" width="136" height="190" rx="18" fill="#F4C95D" stroke="#23305E" stroke-width="3"/>
 
-  <!-- Connectors sit behind the nodes. -->
-  <g fill="none" stroke="#F2B84B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M400 137 V166 H108 V198"/>
-    <path d="M400 166 H303 V198"/>
-    <path d="M400 166 H498 V198"/>
-    <path d="M400 166 H693 V198"/>
-    <path d="M108 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
-    <path d="M303 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
-    <path d="M498 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
-    <path d="M693 188 l-7 12 h14 z" fill="#F2B84B" stroke="none"/>
+  <g fill="#23305E" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <circle cx="90" cy="202" r="18" fill="#FAF7F0" stroke="#2A9D8F" stroke-width="3"/>
+    <text x="90" y="208" font-size="16" font-weight="700">1</text>
+    <text x="90" y="249" font-size="18" font-weight="700">Syllabus</text>
+    <text x="90" y="284" font-size="14"><tspan x="90">Add your course</tspan><tspan x="90" dy="20">syllabus</tspan></text>
+
+    <circle cx="249" cy="202" r="18" fill="#FAF7F0" stroke="#2A9D8F" stroke-width="3"/>
+    <text x="249" y="208" font-size="16" font-weight="700">2</text>
+    <text x="249" y="249" font-size="18" font-weight="700">Schedule</text>
+    <text x="249" y="284" font-size="14"><tspan x="249">Week-by-week</tspan><tspan x="249" dy="20">study plan</tspan></text>
+
+    <circle cx="408" cy="202" r="18" fill="#FAF7F0" stroke="#2A9D8F" stroke-width="3"/>
+    <text x="408" y="208" font-size="16" font-weight="700">3</text>
+    <text x="408" y="249" font-size="18" font-weight="700"><tspan x="408">Focus</tspan><tspan x="408" dy="21">sessions</tspan></text>
+    <text x="408" y="305" font-size="14">Built-in timer</text>
+
+    <circle cx="567" cy="202" r="18" fill="#FAF7F0" stroke="#2A9D8F" stroke-width="3"/>
+    <text x="567" y="208" font-size="16" font-weight="700">4</text>
+    <text x="567" y="249" font-size="18" font-weight="700">Reminders</text>
+    <text x="567" y="284" font-size="14"><tspan x="567">Before exams</tspan><tspan x="567" dy="20">and deadlines</tspan></text>
+
+    <circle cx="726" cy="202" r="18" fill="#23305E"/>
+    <text x="726" y="208" font-size="16" font-weight="700" fill="#FAF7F0">5</text>
+    <text x="726" y="249" font-size="18" font-weight="700"><tspan x="726">Ready for</tspan><tspan x="726" dy="21">exams</tspan></text>
+    <text x="726" y="305" font-size="14">No more cramming</text>
   </g>
 
-  <rect x="210" y="67" width="380" height="70" rx="18" fill="#F7F3EA" stroke="#F2B84B" stroke-width="3"/>
-  <text x="400" y="96" text-anchor="middle" fill="#141B2D" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1">START HERE</text>
-  <text x="400" y="121" text-anchor="middle" fill="#141B2D" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700">What are you in the mood for?</text>
-
-  <g font-family="Helvetica, Arial, sans-serif">
-    <g>
-      <rect x="20" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
-      <path d="M34 200 H182 Q196 200 196 214 V246 H20 V214 Q20 200 34 200" fill="#B3262E"/>
-      <text x="108" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Thrill</text>
-      <text x="108" y="281" text-anchor="middle" fill="#141B2D" font-size="16" font-weight="700">Action / Horror</text>
-      <text x="108" y="322" text-anchor="middle" fill="#141B2D" font-size="14">For a pulse-raising</text>
-      <text x="108" y="343" text-anchor="middle" fill="#141B2D" font-size="14">night at the movies</text>
-    </g>
-    <g>
-      <rect x="215" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
-      <path d="M229 200 H377 Q391 200 391 214 V246 H215 V214 Q215 200 229 200" fill="#B3262E"/>
-      <text x="303" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Laugh</text>
-      <text x="303" y="281" text-anchor="middle" fill="#141B2D" font-size="16" font-weight="700">Comedy</text>
-      <text x="303" y="322" text-anchor="middle" fill="#141B2D" font-size="14">For an easygoing,</text>
-      <text x="303" y="343" text-anchor="middle" fill="#141B2D" font-size="14">feel-good outing</text>
-    </g>
-    <g>
-      <rect x="410" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
-      <path d="M424 200 H572 Q586 200 586 214 V246 H410 V214 Q410 200 424 200" fill="#B3262E"/>
-      <text x="498" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Feel</text>
-      <text x="498" y="278" text-anchor="middle" fill="#141B2D" font-size="15" font-weight="700">Drama / Awards</text>
-      <text x="498" y="299" text-anchor="middle" fill="#141B2D" font-size="15" font-weight="700">contenders</text>
-      <text x="498" y="343" text-anchor="middle" fill="#141B2D" font-size="14">For a story that stays</text>
-      <text x="498" y="364" text-anchor="middle" fill="#141B2D" font-size="14">with you</text>
-    </g>
-    <g>
-      <rect x="605" y="200" width="176" height="190" rx="14" fill="#F7F3EA" stroke="#B3262E" stroke-width="3"/>
-      <path d="M619 200 H767 Q781 200 781 214 V246 H605 V214 Q605 200 619 200" fill="#B3262E"/>
-      <text x="693" y="231" text-anchor="middle" fill="#F7F3EA" font-size="20" font-weight="700">Escape</text>
-      <text x="693" y="278" text-anchor="middle" fill="#141B2D" font-size="14" font-weight="700">Animation / Fantasy</text>
-      <text x="693" y="299" text-anchor="middle" fill="#141B2D" font-size="14" font-weight="700">/ Sci-fi</text>
-      <text x="693" y="343" text-anchor="middle" fill="#141B2D" font-size="14">For a trip somewhere</text>
-      <text x="693" y="364" text-anchor="middle" fill="#141B2D" font-size="14">out of the ordinary</text>
-    </g>
+  <g fill="none" stroke="#2A9D8F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M162 260h12m-6-7 7 7-7 7"/>
+    <path d="M321 260h12m-6-7 7 7-7 7"/>
+    <path d="M480 260h12m-6-7 7 7-7 7"/>
+    <path d="M639 260h12m-6-7 7 7-7 7"/>
   </g>
 
-  <path d="M40 421 H760" stroke="#F2B84B" stroke-width="1" opacity="0.65"/>
-  <text x="400" y="456" text-anchor="middle" fill="#F2B84B" font-family="Helvetica, Arial, sans-serif" font-size="16">Find this month's picks in the guide.</text>
+  <text x="400" y="442" text-anchor="middle" fill="#23305E" font-family="Helvetica, Arial, sans-serif" font-size="16">studyloop.example.com</text>
 </svg>

@@ -1,27 +1,20 @@
-# Social Snippets
+# StudyLoop Social Snippets
 
-## X/Twitter #1 (Guide Teaser)
+## X/Twitter #1
 
-Dune, Avengers, a rowdy Santa, and a cozy musical. Five movies are hitting theaters this December, and we picked one for every mood. Which one is first on your list? #MovieNight #HolidayMovies
+StudyLoop launches January 12, 2027! It turns your syllabus into a week-by-week study schedule, so you can stop cramming. On iOS, Android, and web, with a free plan: studyloop.example.com #StudyLoop #CollegeLife
 
-*Character count: 192*
+*Character count: 211*
 
-## X/Twitter #2 (Pick Highlight)
+## X/Twitter #2
 
-Feeling like a night out with friends? Violent Night 2 hits theaters Dec 4. Santa loses his magic, lands on the naughty list, and has to fend for himself against a mob boss. Rowdy Christmas fun. #ViolentNight2 #MovieNight
+StudyLoop sends reminders before exams and deadlines. Launching January 12, 2027. #StudyLoop #StudyTips
 
-*Character count: 221*
+*Character count: 103*
 
 ## LinkedIn
 
-The holidays have always been a season for gathering, and theaters are one of the few places where we still do it together. Strangers laugh at the same joke, gasp at the same moment, and cheer when the credits roll. In a year full of streaming queues and solo scrolling, that shared experience feels worth protecting.
+Advisors, you've likely met the student who plans to study "later" and then crams the night before an exam. StudyLoop is a study planner you can recommend to them. It turns a course syllabus into a week-by-week study schedule, runs focus sessions with a built-in timer, and sends reminders before exams and deadlines. The idea is to spread study time across the semester so cramming stops being the default. It works on iOS, Android, and the web. The free plan covers up to 3 courses, and StudyLoop Plus ($4.99/month) adds unlimited courses and Google Calendar sync. StudyLoop launches January 12, 2027, at studyloop.example.com. What's one study habit you wish more of your students started the first week of the semester?
+#StudyLoop #AcademicAdvising #StudySkills
 
-This December brings a wide mix: a sci-fi epic, a superhero crossover, an animated family sequel, and a warm musical comedy. Whatever your taste, there is something that makes a good excuse to get friends, family, or coworkers out of the house and into the same room.
-
-For local theaters, the holiday weeks can make or break the year, and every ticket helps keep that tradition alive.
-
-What movie are you planning to see with someone this season?
-
-#Movies #Holidays #Community
-
-*Word count: 137*
+*Word count: 123*

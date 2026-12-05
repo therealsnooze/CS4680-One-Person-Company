@@ -1,27 +1,48 @@
-# What's Worth Watching This December: Your 2026 Holiday Movie Guide
+# Meet StudyLoop: A Study Planner That Helps You Stop Cramming
 
-December is the best month to be a moviegoer. The big blockbusters arrive, the cozy crowd-pleasers show up, and everyone has a few days off to sit in a dark theater with a giant popcorn. Here are five films opening this month to help you plan your next outing.
+Every semester starts the same way. You promise yourself you'll stay on top of things, and then midterms show up out of nowhere. StudyLoop is a new study planner for college students, and it launches on January 12, 2027, just in time for spring semester.
 
-## Violent Night 2 (2026)
+## The Cramming Problem
 
-*Mood: Laugh.* This Christmas action comedy opens December 4. Santa lands on the naughty list, loses his magic, and has to fend for himself against a mob boss, with Mrs. Claus joining the fight. David Harbour returns as Santa, and Kristen Bell plays Mrs. Claus. It's worth seeing because it is the one movie this month that fully embraces the holiday spirit, with a wicked sense of humor. It's best for a night out with friends who like their Christmas cheer a little rowdy. It's an action comedy aimed at adults, so save it for a night without the kids.
+Here's how it usually goes. You start the semester with good intentions. Then classes, work, and everything else fill up your week, and studying keeps getting pushed back. Before long, you're trying to learn a whole semester's worth of material in a rush.
 
-## The Debut (2026)
+Cramming isn't a character flaw. Most of us just never sit down and turn a syllabus into a real plan. Building a schedule for every class is tedious, so it gets skipped, and the work piles up at the end. If that sounds familiar, you're in good company, and it's exactly the habit StudyLoop is meant to change.
 
-*Mood: Feel.* This musical comedy-drama opens in theaters on December 11. Mona, a shy New Jersey housewife, lands a supporting role in a local stage musical. Her demanding director pushes her hard, and the show starts to take over her life. Julianne Moore and Paul Giamatti star, and Jesse Eisenberg writes and directs. It's worth seeing for the performances and the warm, funny story about taking a chance on yourself. It's best for date night or a movie outing with a friend who loves a good character story.
+That's the gap StudyLoop fills. It spreads your study time across the semester automatically, so you stop cramming. The schedule comes from your syllabus, and your study time is spread out week by week.
 
-## Dune: Part Three (2026)
+## How StudyLoop Works
 
-*Mood: Escape.* This sci-fi epic opens December 18 and is directed by Denis Villeneuve. It adapts the next book in the series, following Paul Atreides, now the ruler of the Imperium, as he faces a conspiracy and the weight of his own power. Timothée Chalamet returns in the lead role. It's worth seeing on the biggest screen you can find, because these films are built for huge visuals and booming sound. It's best for sci-fi fans and anyone who wants to disappear into another world for a few hours. If you haven't seen the earlier films, a quick catch-up first will help.
+The idea is simple: **Syllabus → Schedule → Focus sessions → Reminders → Ready for exams.** Here's each step.
 
-## Avengers: Doomsday (2026)
+1. **Syllabus.** You start with the thing your professor already gave you. Your course syllabus is the starting point for everything else.
+2. **Schedule.** StudyLoop turns that syllabus into a week-by-week study schedule. That schedule is what spreads your study time across the semester.
+3. **Focus sessions.** When it's time to work, StudyLoop runs focus sessions with a built-in timer.
+4. **Reminders.** StudyLoop sends reminders before exams and deadlines.
+5. **Ready for exams.** Because your study time is spread across the semester, you stop cramming.
 
-*Mood: Thrill.* The big superhero crossover also opens December 18. The multiverse is collapsing, and heroes from different worlds must team up against Doctor Doom, played by Robert Downey Jr. The Russo brothers direct a huge ensemble cast that includes Chris Hemsworth, Florence Pugh, and Paul Rudd. It's worth seeing for the sheer scale and the fun of watching so many favorite characters share the screen. It's best for superhero fans and groups who love a loud, crowded opening weekend.
+That's the whole loop, from the syllabus you already have to the exams you're studying for. Every step points at the same goal: spreading your study time across the semester so you stop cramming.
 
-## The Angry Birds Movie 3 (2026)
+### What StudyLoop Doesn't Do
 
-*Mood: Laugh.* This animated sequel arrives Christmas week. Red and Silver are now parents of three kids, and they have to balance family life while a new threat appears in their world. Jason Sudeikis and Rachel Bloom lend their voices. It's worth seeing for its silly, wacky humor and bright colors that keep young viewers giggling. It's best for a family with kids, especially if you need a fun afternoon between holiday gatherings.
+We'd rather be upfront. StudyLoop is a planner, not a shortcut. It does not include AI tutoring, homework answers, or grade tracking. It helps you organize your time, and you still do the studying.
 
-## Your Turn
+## Platforms and Pricing
 
-Whether you want a laugh, a good cry, or a trip to another galaxy, this month has something for you. Check your local theater for showtimes, since dates can shift. Then tell us in the comments: which movie are you seeing first, and who are you bringing along?
+StudyLoop works on **iOS, Android, and the web**, so you can use it on your phone or in a browser. There is no desktop app.
+
+There are two plans:
+
+- **Free plan:** Includes up to 3 courses. It's a simple way to try StudyLoop on a few classes first.
+- **StudyLoop Plus:** $4.99 per month. You get unlimited courses and calendar sync with Google Calendar.
+
+If you're taking more than three courses or you live in Google Calendar, StudyLoop Plus is built for you. Otherwise, the free plan may be all you need. Either way, you get the same core idea: your syllabus becomes a schedule, with focus sessions and reminders along the way.
+
+## Get Ready for January 12
+
+StudyLoop launches on **January 12, 2027**, right when spring semester begins. January 12 is the start of spring semester.
+
+To learn more about StudyLoop, visit the website below.
+
+StudyLoop spreads your study time across the semester so you stop cramming. That's true whether you use the free plan or StudyLoop Plus.
+
+Ready to stop cramming? Head to **studyloop.example.com** to learn more and be there when StudyLoop launches on January 12, 2027.
